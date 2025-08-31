@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    /* Background color for the page */
+    background-color: #f0f0f0; /* A light gray background */
+}
+
+/* Style for the heading */
+h1 {
+    position: absolute; /* Position the heading on top of the canvas */
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #333; /* Dark gray text color */
+    font-family: Arial, sans-serif;
+    text-align: center;
+    z-index: 100; /* Ensure the heading is on top of the canvas */
+}
+
+canvas {
+    display: block;
+}
